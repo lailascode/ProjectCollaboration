@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SPLTV Bundling</title>
+    <link rel="stylesheet" href="spltv mtk.css">
+</head>
+
+<body>
+
+<section class="product">
+    <div class="spltv">
+        <h1>Penyelesaian SPLTV Paket Bundling</h1>
+    </div>
+</section>
+
+<section class="meta">
+    <h2>Diketahui</h2>
+    <p>Misalkan variabel berikut digunakan untuk mewakili harga tiap barang:</p>
+    <ul>
+        <li>x = Tas koran</li>
+        <li>y = Hiasan kupu-kupu</li>
+        <li>z = Keranjang Hias</li>
+    </ul>
+
+    <p>Dengan demikian, berdasarkan harga bundling, diperoleh sistem persamaan berikut:</p>
+    <ol>
+        <li><code>x + y + z = 145.000</code></li>
+        <li><code>x + 2y + 2z = 250.000</code></li>
+        <li><code>x + y + 2z = 185.000</code></li>
+    </ol>
+</section>
+
+<h2>Langkah-langkah Penyelesaian</h2>
+
+<ol class="steps">
+
+    <li>
+        <strong>Langkah 1 — Eliminasi untuk mencari nilai y</strong>
+        <p>Kita kurangkan persamaan (2) dan (3) sehingga suku x dan 2z saling hilang.</p>
+
+<pre class="eq">
+(x + 2y + 2z) - (x + y + 2z) = 250.000 - 185.000
+y = 65.000
+</pre>
+    </li>
+
+    <li>
+        <strong>Langkah 2 — Substitusi nilai y ke persamaan (1) untuk mendapatkan hubungan x + z</strong>
+        <p>Kita masukkan nilai <code>y = 65.000</code> ke persamaan pertama.</p>
+
+<pre class="eq">
+x + y + z = 145.000
+x + 65.000 + z = 145.000
+x + z = 80.000
+</pre>
+    </li>
+
+    <li>
+        <strong>Langkah 3 — Eliminasi persamaan (3) dengan (1) untuk mencari nilai z</strong>
+        <p>Kita kurangkan persamaan (3) dengan persamaan (1) agar x dan y hilang.</p>
+
+<pre class="eq">
+(x + y + 2z) - (x + y + z) = 185.000 - 145.000
+z = 40.000
+</pre>
+    </li>
+
+    <li>
+        <strong>Langkah 4 — Substitusi nilai z ke persamaan x + z = 80.000</strong>
+        <p>Setelah z diketahui, kita masukkan ke persamaan yang tersisa untuk menemukan nilai x.</p>
+
+<pre class="eq">
+x + z = 80.000
+x + 40.000 = 80.000
+x = 40.000
+</pre>
+    </li>
+
+</ol>
+
+<section class="conclusion">
+    <h2>Kesimpulan</h2>
+    <p class="note">Jadi, nilai setiap variabel adalah:</p>
+
+    <ul>
+        <li><strong>x = 40.000</strong> (Harga tas koran)</li>
+        <li><strong>y = 65.000</strong> (Harga hiasan kupu-kupu)</li>
+        <li><strong>z = 40.000</strong> (Harga keranjang hias)</li>
+    </ul>
+</section>
+
+<section>
+    <a href="mtk.html" class="btn">Kembali ke halaman awal</a>
+</section>
+
+</body>
+</html>
